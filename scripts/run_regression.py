@@ -305,7 +305,8 @@ def main():
                     break
             mutants.append({"name": name, "kind": "RTL" if is_rtl else "firmware",
                             "desc": desc, "caught": caught_by is not None,
-                            "seed": caught_by, "detail": detail[:160],
+                            "seed": caught_by,
+                            "detail": "".join(c if 32 <= ord(c) < 127 else "?" for c in detail[:160]),
                             "qemu_caught": qemu_caught})
             print(f"mutant {name}: {'CAUGHT' if caught_by is not None else 'MISSED'} {detail[:120]}"
                   + (f" | qemu caught={qemu_caught}" if qemu_caught is not None else ""))
