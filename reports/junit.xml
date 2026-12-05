@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<testsuite name="riscv-baremetal-boot" tests="16" failures="0">
+  <testcase classname="boot" name="seed0"></testcase>
+  <testcase classname="boot" name="seed1"></testcase>
+  <testcase classname="boot" name="seed2"></testcase>
+  <testcase classname="boot" name="seed3"></testcase>
+  <testcase classname="boot" name="seed4"></testcase>
+  <testcase classname="boot" name="seed5"></testcase>
+  <testcase classname="boot" name="seed6"></testcase>
+  <testcase classname="boot" name="seed7"></testcase>
+  <testcase classname="mutation" name="BUG_MEPC_NEXT"></testcase>
+  <testcase classname="mutation" name="BUG_MRET_NO_MIE"></testcase>
+  <testcase classname="mutation" name="BUG_CSRRC_SET"></testcase>
+  <testcase classname="mutation" name="BUG_IRQ_NO_SQUASH"></testcase>
+  <testcase classname="mutation" name="BUG_SB_LANE"></testcase>
+  <testcase classname="mutation" name="BUG_UART_THRE"></testcase>
+  <testcase classname="mutation" name="BUG_FW_NO_BSS_CLEAR"></testcase>
+  <testcase classname="mutation" name="BUG_FW_TRAP_FRAME"></testcase>
+</testsuite>

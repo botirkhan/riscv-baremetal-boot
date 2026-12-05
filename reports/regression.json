@@ -1,0 +1,403 @@
+{
+  "summary": {
+    "sim": "xsim",
+    "cc": "zig",
+    "seeds": 8,
+    "runs_passed": 8,
+    "fw_tests_total": 104,
+    "fw_tests_per_run": 13,
+    "uart_lines_checked": 120,
+    "total_cycles": 1015145,
+    "total_instret": 714724,
+    "total_traps": 215,
+    "total_irqs": 183,
+    "total_chars": 5200,
+    "frame_errors": 0,
+    "qemu": false,
+    "qemu_identical": null,
+    "mutants_caught": 8,
+    "mutants_total": 8,
+    "gdb": null,
+    "image_sizes": {
+      "text": 4952,
+      "rodata": 1040,
+      "data": 8,
+      "bss": 552,
+      "image_bytes": 6000,
+      "ram_bytes": 8192
+    },
+    "elapsed_s": 144.1
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "uart_div": 8,
+      "tick": 400,
+      "fill": 1,
+      "sizes": {
+        "text": 4952,
+        "rodata": 1040,
+        "data": 8,
+        "bss": 552,
+        "image_bytes": 6000,
+        "ram_bytes": 8192
+      },
+      "rtl": {
+        "status": "PASS",
+        "code": "0x00005555",
+        "cycles": 126328,
+        "instret": 89206,
+        "stalls": 8667,
+        "flushes": 14207,
+        "traps": 38,
+        "irqs": 34,
+        "chars": 650,
+        "frame_err": 0,
+        "wall_s": 4.57
+      },
+      "rtl_lines_ok": 15,
+      "rtl_err": null,
+      "fw_tests_passed": 13,
+      "rtl_info": [
+        "info: image 6000 bytes (text+rodata+data), bss 552 bytes, stack top 0x80002000",
+        "info: 100-iteration loop: 905 cycles, 506 instret",
+        "info: 29 timer interrupts over 1 reg_stress rounds",
+        "info: 38 traps taken"
+      ],
+      "ok": true
+    },
+    {
+      "seed": 1,
+      "uart_div": 11,
+      "tick": 900,
+      "fill": 2,
+      "sizes": {
+        "text": 4952,
+        "rodata": 1040,
+        "data": 8,
+        "bss": 552,
+        "image_bytes": 6000,
+        "ram_bytes": 8192
+      },
+      "rtl": {
+        "status": "PASS",
+        "code": "0x00005555",
+        "cycles": 145123,
+        "instret": 98416,
+        "stalls": 11934,
+        "flushes": 17375,
+        "traps": 20,
+        "irqs": 16,
+        "chars": 650,
+        "frame_err": 0,
+        "wall_s": 3.97
+      },
+      "rtl_lines_ok": 15,
+      "rtl_err": null,
+      "fw_tests_passed": 13,
+      "rtl_info": [
+        "info: image 6000 bytes (text+rodata+data), bss 552 bytes, stack top 0x80002000",
+        "info: 100-iteration loop: 905 cycles, 506 instret",
+        "info: 11 timer interrupts over 1 reg_stress rounds",
+        "info: 20 traps taken"
+      ],
+      "ok": true
+    },
+    {
+      "seed": 2,
+      "uart_div": 6,
+      "tick": 640,
+      "fill": 3,
+      "sizes": {
+        "text": 4952,
+        "rodata": 1040,
+        "data": 8,
+        "bss": 552,
+        "image_bytes": 6000,
+        "ram_bytes": 8192
+      },
+      "rtl": {
+        "status": "PASS",
+        "code": "0x00005555",
+        "cycles": 114823,
+        "instret": 83251,
+        "stalls": 6873,
+        "flushes": 12335,
+        "traps": 26,
+        "irqs": 22,
+        "chars": 650,
+        "frame_err": 0,
+        "wall_s": 3.84
+      },
+      "rtl_lines_ok": 15,
+      "rtl_err": null,
+      "fw_tests_passed": 13,
+      "rtl_info": [
+        "info: image 6000 bytes (text+rodata+data), bss 552 bytes, stack top 0x80002000",
+        "info: 100-iteration loop: 905 cycles, 506 instret",
+        "info: 17 timer interrupts over 1 reg_stress rounds",
+        "info: 26 traps taken"
+      ],
+      "ok": true
+    },
+    {
+      "seed": 3,
+      "uart_div": 11,
+      "tick": 800,
+      "fill": 4,
+      "sizes": {
+        "text": 4952,
+        "rodata": 1040,
+        "data": 8,
+        "bss": 552,
+        "image_bytes": 6000,
+        "ram_bytes": 8192
+      },
+      "rtl": {
+        "status": "PASS",
+        "code": "0x00005555",
+        "cycles": 144862,
+        "instret": 98270,
+        "stalls": 11887,
+        "flushes": 17340,
+        "traps": 22,
+        "irqs": 18,
+        "chars": 650,
+        "frame_err": 0,
+        "wall_s": 3.97
+      },
+      "rtl_lines_ok": 15,
+      "rtl_err": null,
+      "fw_tests_passed": 13,
+      "rtl_info": [
+        "info: image 6000 bytes (text+rodata+data), bss 552 bytes, stack top 0x80002000",
+        "info: 100-iteration loop: 905 cycles, 506 instret",
+        "info: 13 timer interrupts over 1 reg_stress rounds",
+        "info: 22 traps taken"
+      ],
+      "ok": true
+    },
+    {
+      "seed": 4,
+      "uart_div": 10,
+      "tick": 600,
+      "fill": 5,
+      "sizes": {
+        "text": 4952,
+        "rodata": 1040,
+        "data": 8,
+        "bss": 552,
+        "image_bytes": 6000,
+        "ram_bytes": 8192
+      },
+      "rtl": {
+        "status": "PASS",
+        "code": "0x00005555",
+        "cycles": 137164,
+        "instret": 94422,
+        "stalls": 10584,
+        "flushes": 16064,
+        "traps": 27,
+        "irqs": 23,
+        "chars": 650,
+        "frame_err": 0,
+        "wall_s": 3.98
+      },
+      "rtl_lines_ok": 15,
+      "rtl_err": null,
+      "fw_tests_passed": 13,
+      "rtl_info": [
+        "info: image 6000 bytes (text+rodata+data), bss 552 bytes, stack top 0x80002000",
+        "info: 100-iteration loop: 905 cycles, 506 instret",
+        "info: 18 timer interrupts over 1 reg_stress rounds",
+        "info: 27 traps taken"
+      ],
+      "ok": true
+    },
+    {
+      "seed": 5,
+      "uart_div": 8,
+      "tick": 860,
+      "fill": 6,
+      "sizes": {
+        "text": 4952,
+        "rodata": 1040,
+        "data": 8,
+        "bss": 552,
+        "image_bytes": 6000,
+        "ram_bytes": 8192
+      },
+      "rtl": {
+        "status": "PASS",
+        "code": "0x00005555",
+        "cycles": 126634,
+        "instret": 89172,
+        "stalls": 8854,
+        "flushes": 14292,
+        "traps": 21,
+        "irqs": 17,
+        "chars": 650,
+        "frame_err": 0,
+        "wall_s": 3.79
+      },
+      "rtl_lines_ok": 15,
+      "rtl_err": null,
+      "fw_tests_passed": 13,
+      "rtl_info": [
+        "info: image 6000 bytes (text+rodata+data), bss 552 bytes, stack top 0x80002000",
+        "info: 100-iteration loop: 905 cycles, 506 instret",
+        "info: 12 timer interrupts over 1 reg_stress rounds",
+        "info: 21 traps taken"
+      ],
+      "ok": true
+    },
+    {
+      "seed": 6,
+      "uart_div": 7,
+      "tick": 400,
+      "fill": 7,
+      "sizes": {
+        "text": 4952,
+        "rodata": 1040,
+        "data": 8,
+        "bss": 552,
+        "image_bytes": 6000,
+        "ram_bytes": 8192
+      },
+      "rtl": {
+        "status": "PASS",
+        "code": "0x00005555",
+        "cycles": 119104,
+        "instret": 85594,
+        "stalls": 7465,
+        "flushes": 13002,
+        "traps": 38,
+        "irqs": 34,
+        "chars": 650,
+        "frame_err": 0,
+        "wall_s": 3.74
+      },
+      "rtl_lines_ok": 15,
+      "rtl_err": null,
+      "fw_tests_passed": 13,
+      "rtl_info": [
+        "info: image 6000 bytes (text+rodata+data), bss 552 bytes, stack top 0x80002000",
+        "info: 100-iteration loop: 905 cycles, 506 instret",
+        "info: 29 timer interrupts over 1 reg_stress rounds",
+        "info: 38 traps taken"
+      ],
+      "ok": true
+    },
+    {
+      "seed": 7,
+      "uart_div": 4,
+      "tick": 760,
+      "fill": 8,
+      "sizes": {
+        "text": 4952,
+        "rodata": 1040,
+        "data": 8,
+        "bss": 552,
+        "image_bytes": 6000,
+        "ram_bytes": 8192
+      },
+      "rtl": {
+        "status": "PASS",
+        "code": "0x00005555",
+        "cycles": 101107,
+        "instret": 76393,
+        "stalls": 4604,
+        "flushes": 10042,
+        "traps": 23,
+        "irqs": 19,
+        "chars": 650,
+        "frame_err": 0,
+        "wall_s": 3.7
+      },
+      "rtl_lines_ok": 15,
+      "rtl_err": null,
+      "fw_tests_passed": 13,
+      "rtl_info": [
+        "info: image 6000 bytes (text+rodata+data), bss 552 bytes, stack top 0x80002000",
+        "info: 100-iteration loop: 905 cycles, 506 instret",
+        "info: 14 timer interrupts over 1 reg_stress rounds",
+        "info: 23 traps taken"
+      ],
+      "ok": true
+    }
+  ],
+  "mutants": [
+    {
+      "name": "BUG_MEPC_NEXT",
+      "kind": "RTL",
+      "desc": "exception saves mepc = PC+4 instead of the faulting PC",
+      "caught": true,
+      "seed": 0,
+      "detail": "FAIL: [FAIL] 05 ecall_trap: mcause/mepc wrong (got 0x0000000b)",
+      "qemu_caught": null
+    },
+    {
+      "name": "BUG_MRET_NO_MIE",
+      "kind": "RTL",
+      "desc": "MRET does not restore mstatus.MIE from MPIE",
+      "caught": true,
+      "seed": 0,
+      "detail": "TIMEOUT: [FAIL] 08 mret_restores_mie: mstatus after mret (got 0x00001880)",
+      "qemu_caught": null
+    },
+    {
+      "name": "BUG_CSRRC_SET",
+      "kind": "RTL",
+      "desc": "CSRRC/CSRRCI set bits instead of clearing them",
+      "caught": true,
+      "seed": 0,
+      "detail": "TIMEOUT: [FAIL] 03 csr_rw_rs_rc_imm: CSR op mismatch, bitmask (got 0x0000002c)",
+      "qemu_caught": null
+    },
+    {
+      "name": "BUG_IRQ_NO_SQUASH",
+      "kind": "RTL",
+      "desc": "interrupted instruction still commits (runs twice after MRET)",
+      "caught": true,
+      "seed": 0,
+      "detail": "FAIL: [FAIL] 10 irq_during_reg_stress: hash differs from no-irq run (got 0x00112983)",
+      "qemu_caught": null
+    },
+    {
+      "name": "BUG_SB_LANE",
+      "kind": "RTL",
+      "desc": "SB always writes byte lane 0",
+      "caught": true,
+      "seed": 0,
+      "detail": "FAIL: line 1: expected 'boot: rv32i bare-metal firmware' got '\u007f\u00ff\u00b7\u00ff\u00bf\u00ff\u00b7\u00bf\u00bf\u00ff\u00bf\u00ff\u00bf\u00bf\u00ff\u00db\u00bf\u00ff\u00b7\u00bf\u00bf\u00bf\u00bf\u00b7\u00ff\u00f7\u00fb\u00bf\u00ff\u00bf\u00ff\u00ff\u00b7\u00fb\u00fb\u00ff\u00bf{?5?\u00ff\u00bf{?=??\u00ff\u00bf{?\u00ef?\u00ff\u00bf{??\u00fd\u00fd\u00ff\u00b7\u00b7\u00ff\u00bf\u00ff\u00b7\u00fb\u00bf\u00bf\u00b7\u00fb\u00ff\u00ff\u00ff\u00ff\u00ff\u00bf{=\u00ff\u00fd\u00ff\u00bf{=\u00ff\u00fd\u00ff\u00bf{=5\u007f\u00ff\u00bf{",
+      "qemu_caught": null
+    },
+    {
+      "name": "BUG_UART_THRE",
+      "kind": "RTL",
+      "desc": "UART LSR.THRE reads 1 while a byte is still shifting out",
+      "caught": true,
+      "seed": 0,
+      "detail": "PASS: line 1: expected 'boot: rv32i bare-metal firmware' got 'o 3 rmafmrioig6 t e+daa)b 5 t,tko082'",
+      "qemu_caught": null
+    },
+    {
+      "name": "BUG_FW_NO_BSS_CLEAR",
+      "kind": "firmware",
+      "desc": "crt0 skips zeroing .bss",
+      "caught": true,
+      "seed": 0,
+      "detail": "FAIL: line 2: expected '[PASS] 01 bss_zero_data_init' got '[PASS] 1000125341 bss_zero_data_init'",
+      "qemu_caught": null
+    },
+    {
+      "name": "BUG_FW_TRAP_FRAME",
+      "kind": "firmware",
+      "desc": "trap entry restores t1 from t0's stack slot",
+      "caught": true,
+      "seed": 0,
+      "detail": "FAIL: [FAIL] 10 irq_during_reg_stress: hash differs from no-irq run (got 0x346e6d1f)",
+      "qemu_caught": null
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+name: boot-regression
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  regression:
+    # One GCC-built ELF per seed boots in QEMU virt and on the RTL core
+    # (Verilator); transcripts must match. Then 6 RTL + 2 firmware mutants
+    # must each be caught, and GDB must attach through QEMU's gdbstub.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install RISC-V GCC, QEMU, GDB, Verilator
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            gcc-riscv64-unknown-elf qemu-system-misc gdb-multiarch verilator
+          riscv64-unknown-elf-gcc --version | head -1
+          qemu-system-riscv32 --version | head -1
+          verilator --version
+
+      - name: Build canonical image and print its size
+        run: |
+          riscv64-unknown-elf-gcc -march=rv32i_zicsr -mabi=ilp32 -Os -ffreestanding \
+            -nostdlib -fno-pic -mcmodel=medany -Wall -Wextra -g -Ifw/include \
+            -T fw/link.ld -Wl,--gc-sections -o fw.elf fw/src/*.S fw/src/*.c
+          riscv64-unknown-elf-size -A fw.elf | grep -E '^\.(text|rodata|data|bss)|Total'
+
+      - name: Boot regression (Verilator + QEMU + GDB + mutants)
+        run: python3 scripts/run_regression.py --sim verilator --cc gcc --seeds 8 --mutant-seeds 2 --qemu --gdb
+
+      - name: Job summary
+        if: always()
+        run: |
+          cat docs/test_results.md >> "$GITHUB_STEP_SUMMARY" || true
+          cat docs/mutation_results.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: boot-regression
+          path: |
+            docs/
+            reports/
+            fw.elf
+            build/runs/seed0/*.log
+            build/runs/seed0/fw.elf
+            build/gdb/
